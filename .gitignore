@@ -1,0 +1,8 @@
+# Grafana data
+grafana/data/
+
+# Prometheus data
+prometheus/data/
+
+# Mac
+.DS_Store
